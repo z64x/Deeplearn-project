@@ -22,5 +22,6 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Course assignment PDF
+# Course assignment PDF & personal presentation script
 Proiecte_DL.pdf
+report/presentation_script.md

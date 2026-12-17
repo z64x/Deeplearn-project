@@ -10,3 +10,4 @@ ipykernel
 nbconvert
 pyarrow
 python-pptx
+markdown
